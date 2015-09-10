@@ -1,5 +1,12 @@
 Welcome to the javacpp-tutorial-cpp wiki!
 
+How to set a #define or #undef  before generating the Java file : 
+
+``` java
+    public void map(InfoMap infoMap) {
+ infoMap.put(new Info("WITH_EXTRA_STUFF_SUPPORT").define(false));
+}
+```
 
 Error related to C++11
 
